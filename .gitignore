@@ -1,0 +1,21 @@
+# Dependencies
+**/node_modules/
+
+# Local environment files
+**/.env
+**/.env.*
+!**/.env.example
+
+# Generated output
+/frontend/build/
+**/coverage/
+
+# Runtime uploads
+/backend/uploads/*
+!/backend/uploads/.gitkeep
+
+# Logs and operating system files
+npm-debug.log*
+yarn-debug.log*
+.DS_Store
+Thumbs.db
