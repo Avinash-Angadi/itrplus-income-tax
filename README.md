@@ -1,3 +1,5 @@
+live demo link https://github.com/Avinash-Angadi/Ai-food-demand-prediction.git
+
 # ITRPLUS - Income Tax Planning and Filing
 
 ITRPLUS is a React frontend with a Node.js/Express API and MongoDB persistence. It includes tax calculation and regime comparison tools, account registration and login, saved filing records, PDF summaries, and document uploads.
